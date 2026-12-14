@@ -1,6 +1,6 @@
 format = "jant-site"
 version = 1
-generated_at = "2026-12-10T11:43:10.000Z"
+generated_at = "2026-12-14T09:20:58.000Z"
 site_name = "行思录·MaddingLynx"
 site_description = "行思录·MaddingLynx 的个人博客：记录思考、学习与生活。"
 site_language = "zh-Hans"
@@ -81,9 +81,9 @@ type = "collection"
 sequence = "00"
 slug = "now"
 title = "Now"
-entry_count = 36
-recent_activity_label = "24m ago"
-recent_activity_iso = "2026-12-10T11:18:36.000Z"
+entry_count = 37
+recent_activity_label = "1m ago"
+recent_activity_iso = "2026-12-14T09:20:58.000Z"
 
 [[directory]]
 type = "collection"
@@ -132,5 +132,5 @@ sequence = "11"
 slug = "mei-hao-shun-jian"
 title = "美好瞬间"
 entry_count = 2
-recent_activity_label = "1d ago"
+recent_activity_label = "4d ago"
 recent_activity_iso = "2026-12-09T10:54:21.000Z"

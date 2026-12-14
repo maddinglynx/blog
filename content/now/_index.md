@@ -3,7 +3,7 @@ title: "Now"
 slug: "now"
 type: "collection"
 sort_order: "newest"
-entry_count: 36
+entry_count: 37
 outputs:
   - "html"
   - "rss"
