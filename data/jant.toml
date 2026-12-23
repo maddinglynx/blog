@@ -1,6 +1,6 @@
 format = "jant-site"
 version = 1
-generated_at = "2026-12-23T07:13:32.000Z"
+generated_at = "2026-12-23T07:14:53.000Z"
 site_name = "行思录·MaddingLynx"
 site_description = "行思录·MaddingLynx 的个人博客：记录思考、学习与生活。"
 site_language = "zh-Hans"
@@ -140,6 +140,6 @@ type = "collection"
 sequence = "12"
 slug = "xiao-xiao-shuo-shuo"
 title = "小小说说"
-entry_count = 3
+entry_count = 4
 recent_activity_label = "1m ago"
-recent_activity_iso = "2026-12-23T07:13:32.000Z"
+recent_activity_iso = "2026-12-23T07:14:53.000Z"
